@@ -49,7 +49,7 @@
  					<!-- general form elements -->
  					<div>
 						{{-- NASA PATS MAG UUPLOAD NG SHIPMENT CONFIRMATION PARA SA CN PPTS --}}
-						<iframe  src="http://rapidx/pats/iframe_request?username={{ Auth::user()->username }}&emp_id={{ Auth::user()->employee_id }}" style="border: none;" no-border height="850" width="100%">></iframe>
+						<iframe  src="http://rapidxv3/pats/iframe_request?username={{ Auth::user()->username }}&emp_id={{ Auth::user()->employee_id }}" style="border: none;" no-border height="850" width="100%">></iframe>
  					</div>
 				</div>
 			</div>

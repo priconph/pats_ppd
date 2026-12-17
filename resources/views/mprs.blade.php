@@ -29,7 +29,7 @@
  				<div class="col-12">
  					<!-- general form elements -->
  					<div>
-						<iframe  src="http://rapidx/mprs/machine_parameter?username={{ Auth::user()->username }}
+						<iframe  src="http://rapidxv3/mprs/machine_parameter?username={{ Auth::user()->username }}
 							&emp_id={{ Auth::user()->employee_id }}
 							&iframe=oqc
 							&system_table=assembly_oqc_lot_apps
